@@ -16,7 +16,7 @@ Resources that may help:
 
 * https://projectlombok.org/  
   The lombok installer copies the jar file to the eclipse directory and edits eclipse.ini.  
-  -> Successfully resolved lombock issue for Eclipse 2020-03
+  -> **Successfully resolved both issues for Eclipse 2020-03**
 * Setting up Lombok with Eclipse and Intellij  
   https://www.baeldung.com/lombok-ide
 * Jackson Databind  
