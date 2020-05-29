@@ -23,3 +23,6 @@ Resources that may help:
   https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind
 * Jackson Dependency Issue in Spring Boot with Maven Build  
   https://springframework.guru/jackson-dependency-issue-spring-boot-maven/
+* https://github.com/FasterXML/jackson-docs  
+  https://github.com/FasterXML/jackson-databind  
+  https://github.com/FasterXML/jackson-databind/wiki
