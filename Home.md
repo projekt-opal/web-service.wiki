@@ -19,3 +19,5 @@ Resources that may help:
   Note: Even with these changes, the installation was not successful for Eclipse 2020-03
 * Setting up Lombok with Eclipse and Intellij  
   https://www.baeldung.com/lombok-ide
+* Jackson Databind  
+  https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind
