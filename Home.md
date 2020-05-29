@@ -21,3 +21,5 @@ Resources that may help:
   https://www.baeldung.com/lombok-ide
 * Jackson Databind  
   https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind
+* Jackson Dependency Issue in Spring Boot with Maven Build  
+  https://springframework.guru/jackson-dependency-issue-spring-boot-maven/
