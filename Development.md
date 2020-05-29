@@ -10,7 +10,7 @@ You have to set the following variables to configure Elasticsearch access:
 
 ```
 ES_INDEX=opal
-OPAL_ELASTICSEARCH_URL=
+OPAL_ELASTICSEARCH_URL=localhost
 OPAL_ELASTICSEARCH_PORT=9200
 ```
 
