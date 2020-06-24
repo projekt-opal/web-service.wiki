@@ -35,3 +35,7 @@ Right click on project name -> Run As -> Maven Build...
 In the goals, enter `spring-boot:run` then click Run button.
 
 Finally, you will get a response here: http://localhost:8081/
+
+### Testing
+
+* Integration tests can be found in the [test](https://github.com/projekt-opal/web-service/tree/master/src/test) directory
