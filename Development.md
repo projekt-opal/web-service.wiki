@@ -31,12 +31,12 @@ If you don't have access to `/var/log/` you have 2 options:
 
 ### Start the project using Maven
 
-In Eclipse:
+**In Eclipse:**
 
 Right click on project name -> Run As -> Maven Build...  
 In the goals, enter `spring-boot:run` then click Run button.
 
-From the command line:
+**From the command line:**
 
 `mvn spring-boot:run`
 
