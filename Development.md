@@ -29,7 +29,7 @@ If you don't have access to `/var/log/` you have 2 options:
   or
 * Edit the 2 occurences of `/var/log/opal/webservices.log` in [src/main/resources/logback-spring.xml](../blob/master/src/main/resources/logback-spring.xml)
 
-### Start the project in Eclipse
+### Start the project using Maven
 
 In Eclipse:
 
