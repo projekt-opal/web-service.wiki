@@ -22,7 +22,7 @@ OPAL_ELASTICSEARCH_URL=opal_es.cs.uni-paderborn.de
 OPAL_ELASTICSEARCH_PORT=9200
 ```
 
-OPAL developers can use our OPAL-data machine. It is available via UPB VPN.  
+OPAL developers can use our OPAL-data machine. It is available via UPB **VPN**.  
 In Eclipse, you can set the environment variables in your run-configuration.
 
 
