@@ -48,7 +48,7 @@ In the goals, enter `spring-boot:run` then click Run button.
 **From the command line:**
 
 ```
-export ES_INDEX=opal                                                                                                  
+export ES_INDEX=opal
 export OPAL_ELASTICSEARCH_URL=localhost
 export OPAL_ELASTICSEARCH_PORT=9200
 mvn spring-boot:run
