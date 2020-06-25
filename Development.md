@@ -14,6 +14,14 @@ OPAL_ELASTICSEARCH_URL=localhost
 OPAL_ELASTICSEARCH_PORT=9200
 ```
 
+Other values may be:
+
+```
+ES_INDEX=opal_2020
+OPAL_ELASTICSEARCH_URL=opal_es.cs.uni-paderborn.de
+OPAL_ELASTICSEARCH_PORT=9200
+```
+
 OPAL developers can use our OPAL-data machine. It is available via UPB VPN.  
 In Eclipse, you can set the environment variables in your run-configuration.
 
@@ -33,12 +41,18 @@ If you don't have access to `/var/log/` you have 2 options:
 
 **In Eclipse:**
 
+First set the 3 configuration variables described above.  
 Right click on project name -> Run As -> Maven Build...  
 In the goals, enter `spring-boot:run` then click Run button.
 
 **From the command line:**
 
-`mvn spring-boot:run`
+```
+export ES_INDEX=opal                                                                                                  
+export OPAL_ELASTICSEARCH_URL=localhost
+export OPAL_ELASTICSEARCH_PORT=9200
+mvn spring-boot:run
+```
 
 Finally, you will get a response here: http://localhost:8081/
 
