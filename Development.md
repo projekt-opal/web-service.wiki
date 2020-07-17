@@ -41,9 +41,13 @@ If you don't have access to `/var/log/` you have 2 options:
 
 **In Eclipse:**
 
-First set the 3 configuration variables described above.  
-Right click on project name -> Run As -> Maven Build...  
-In the goals, enter `spring-boot:run` then click Run button.
+* Right click on project name -> Run As -> Maven Build...  
+In the goals, enter `spring-boot:run` then click Run button.  
+Now a Eclipse run configuration is created, but the configuration itself is missing.
+* Set the 3 configuration variables described above:  
+  Eclipse menu -> Run -> Run Configurations ... -> Select project -> Environment
+* Right click on project name -> Run As -> Maven Build...  
+  In the goals, enter `spring-boot:run` then click Run button.
 
 **From the command line:**
 
