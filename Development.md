@@ -58,7 +58,7 @@ export OPAL_ELASTICSEARCH_PORT=9200
 mvn spring-boot:run
 ```
 
-Finally, you will get a response here: http://localhost:8081/
+Finally, you will get a response here: http://localhost:8081/opalinfo
 
 ### Testing
 
