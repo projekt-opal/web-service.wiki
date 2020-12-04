@@ -26,6 +26,11 @@ OPAL developers can use our OPAL-data machine. It is available via UPB **VPN**.
 In Eclipse, you can set the environment variables in your run-configuration.
 
 
+### Set the SPARQL endpoints for dataset history feature
+
+[config/sparql-config.properties](../blob/master/config/sparql-config.properties)
+
+
 ### Set the log file
 
 If you don't have access to `/var/log/` you have 2 options:
