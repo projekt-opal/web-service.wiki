@@ -28,7 +28,8 @@ In Eclipse, you can set the environment variables in your run-configuration.
 
 ### Set the SPARQL endpoints for dataset history feature
 
-[config/sparql-config.properties](../blob/master/config/sparql-config.properties)
+If the SPARQL endpoint changed, edit the file 
+[config/sparql-config.properties](../blob/master/config/sparql-config.properties).
 
 
 ### Set the log file
