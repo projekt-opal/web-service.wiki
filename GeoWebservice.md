@@ -1,6 +1,7 @@
 ## Examples for geo webservice
 
-http://localhost:8081/getGeoDatasets?top=52.0169812&left=8.5&bottom=52&right=8.6
+- http://localhost:8081/getGeoDatasets?top=52.0169812&left=8.5&bottom=52&right=8.6
+- http://localhost:8081/getGeoDatasetsHtml?top=52.0169812&left=8.5&bottom=52&right=8.6&urlPrefix=http%3A%2F%2Flocalhost%3A3000%2Fview%2FdatasetView%3Furi%3D
 
 ```Java
 double top = 52.5476191;
